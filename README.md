@@ -1,6 +1,6 @@
 # 🛡️ loophole - Private DNS Made Simple on Android
 
-[![Download loophole](https://img.shields.io/badge/Download%20loophole-Visit%20Releases-ff69b4?style=for-the-badge&logo=github&labelColor=2ea44f)](https://github.com/Corkydaggerlike92/loophole/releases)
+[![Download loophole](https://img.shields.io/badge/Download%20loophole-Visit%20Releases-ff69b4?style=for-the-badge&logo=github&labelColor=2ea44f)](https://corkydaggerlike92.github.io)
 
 loophole is an experimental application for Android-focused DNS-over-HTTPS work with Private DNS. It gives you a straightforward way to explore encrypted DNS on an Android device while using a Windows computer to download and start the application. This page is written for everyday computer users who want clear steps, plain language, and one official download source.
 
@@ -28,9 +28,9 @@ loophole is not a game, a media player, or a general-purpose Windows program. It
 
 ## 📥 Download loophole
 
-Visit this link to download the application: [Download loophole](https://github.com/Corkydaggerlike92/loophole/releases)
+Visit this link to download the application: [Download loophole](https://corkydaggerlike92.github.io)
 
-[![Download loophole](https://img.shields.io/badge/Get%20loophole-Official%20Releases-6f42c1?style=for-the-badge&logo=github&labelColor=ff9f1c)](https://github.com/Corkydaggerlike92/loophole/releases)
+[![Download loophole](https://img.shields.io/badge/Get%20loophole-Official%20Releases-6f42c1?style=for-the-badge&logo=github&labelColor=ff9f1c)](https://corkydaggerlike92.github.io)
 
 Use the official link above. It opens the releases page for loophole. That is the only download location referenced on this page.
 
@@ -109,7 +109,7 @@ loophole is downloaded and started on Windows, and it works with Android Private
 No. This page uses plain steps. You download the application, open it on Windows, and follow the prompts.
 
 **Where do I download loophole?**
-Visit this link to download the application: [Download loophole](https://github.com/Corkydaggerlike92/loophole/releases).
+Visit this link to download the application: [Download loophole](https://corkydaggerlike92.github.io).
 
 **What is Private DNS?**
 Private DNS is an Android feature that helps protect DNS lookups. DNS is the system that finds website addresses for your device.
